@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#102b43"/></linearGradient><linearGradient id="cyan" x2="1"><stop stop-color="#1686c9"/><stop offset="1" stop-color="#35d5f2"/></linearGradient></defs>
+<rect width="900" height="620" fill="url(#bg)"/><circle cx="450" cy="95" r="210" fill="#1686c9" opacity=".10"/>
+<rect x="250" y="28" width="400" height="564" rx="28" fill="#081522" stroke="#31516a" stroke-width="2"/>
+<rect x="414" y="48" width="72" height="4" rx="2" fill="#52728a"/>
+<rect x="410" y="83" width="80" height="80" rx="24" fill="url(#cyan)"/><text x="450" y="135" text-anchor="middle" fill="#061421" font-family="Arial" font-size="30" font-weight="700">HT</text>
+<text x="450" y="195" text-anchor="middle" fill="#f4f8fc" font-family="Arial" font-size="25" font-weight="700">Hithallo Trindade</text><text x="450" y="222" text-anchor="middle" fill="#35d5f2" font-family="Arial" font-size="15">@hithallotrindade</text>
+<text x="450" y="252" text-anchor="middle" fill="#9aafc3" font-family="Arial" font-size="13">Desenvolvedor Web em formação</text>
+<g fill="#102238" stroke="#31516a"><rect x="290" y="286" width="320" height="48" rx="12"/><rect x="290" y="346" width="320" height="48" rx="12"/><rect x="290" y="406" width="320" height="48" rx="12"/><rect x="290" y="466" width="320" height="48" rx="12"/></g>
+<g fill="#f4f8fc" font-family="Arial" font-size="15" font-weight="700"><text x="450" y="316" text-anchor="middle">Meu portfólio ↗</text><text x="450" y="376" text-anchor="middle">GitHub ↗</text><text x="450" y="436" text-anchor="middle">Instagram ↗</text><text x="450" y="496" text-anchor="middle">WhatsApp ↗</text></g>
+<text x="450" y="558" text-anchor="middle" fill="#35d5f2" font-family="Arial" font-size="14" font-weight="700">TDEV STUDIO</text><text x="450" y="578" text-anchor="middle" fill="#9aafc3" font-family="Arial" font-size="10">SITES PROFISSIONAIS E SOLUÇÕES DIGITAIS</text>
+</svg>
