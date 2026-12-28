@@ -1428,3 +1428,38 @@ html { scroll-padding-top: 115px; }
   .cabecalho nav { gap: 6px 10px; }
   .cabecalho nav a { font-size: 10px; }
 }
+
+/* ========================================
+   CATEGORIAS DO PORTFOLIO
+======================================== */
+.grupo-projetos {
+  margin-top: 42px;
+}
+
+.titulo-grupo-projetos {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+  color: var(--texto);
+  font-size: clamp(19px, 2.5vw, 24px);
+  font-weight: 750;
+  letter-spacing: -0.5px;
+}
+
+.titulo-grupo-projetos::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, var(--borda), transparent);
+}
+
+.grupo-projetos .grade-projetos {
+  margin-top: 0;
+}
+
+@media (max-width: 650px) {
+  .grupo-projetos {
+    margin-top: 32px;
+  }
+}
